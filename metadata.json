@@ -1,0 +1,6 @@
+{
+  "name": "Bobo & The Magical Rainbow Carrot",
+  "description": "An interactive colourful cartoon storybook game for kids ages 2–5 about sharing and friendship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
